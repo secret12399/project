@@ -251,7 +251,7 @@ const story = {
             },
             {
                 text: "Skip to current",
-                next: "keeps"
+                next: "BOMBS"
             },
         ]
     },
@@ -764,25 +764,75 @@ const story = {
             'You put the documents in your pocket and refuse to hand them over. "I will keep these until we\'re certain that all of the information we need to destroy is here. If any is missing, we will find it and destroy those as well." Robert reluctantly agrees and leaves. You invite Coop and Boop to head to the command room to look through the documents, hoping to keep your distance from Robert due to your suspicions. You hear a hissing noise outside of the room, followed by thuds and high-pitched beeping. A faint smoke creeps into the room and makes you feel dizzy almost instantly. The three of you run to the armoury at the back of the room and grab gas masks. While there, you also have the opportunity to secure more weaponry. Available are guns, swords, bats, explosives, and any weaponry you can imagine. Given the time constraints and weight of the equipment, you can only grab one large item and one small item.',
         choices:[ 
             {
-                text: 'Select weaponry (indicate selection)',
-                next: ""
+                text: 'Take a dagger and AK-47',
+                next: "nextybear"
+            },  
+        ]
+    },
+
+    nextybear: {
+        chapter: "P18: Take Up Arms",
+
+        text:
+            'Equipped with the gas mask, gun, and dagger, you leave the bunker with Coop and Boop, seeing Robert\'s car pulling out right as you get outside. You see a police car sitting unattended and running across the street. Behind it there is a locked sedan.',
+        choices:[ 
+            {
+                text: 'Take the police car',
+                next: "popocar"
+            },  
+            {
+                text: 'Steal the sedan',
+                next: "sedanski"
             },  
         ]
     },
     
-    ALSO_BOMBS: {
-        chapter: "P17-2: Hand Them Over",
+    popocar: {
+        chapter: "P18-1: Take The Police Car",
 
         text:
-            'You are suspicious of Robert, but you know that refusing to hand over the documents bodes poorly when they are right in front of him. You hand over the documents. Robert immediately ignites them, to the cheers of the fellow raccoons. "I\'ll grab some champagne to celebrate!" exclaims Robert. Everybody prepares for a feast to celebrate the destruction of the documents and the completion of RaccGang\'s work. You remain wary, and consider the possibility that Robert may have malicious plans due to your suspicions. As you sit at the table with the raccoons, steel bars drop down and encircle everybody. Robert runs out and plants bombs outside the cage. "I\'m finally free! But you all know too much. You have to die." he shouts. He starts a five minute timer on the bombs and runs out before they explode. However, one of the raccoons you saved when you went back in the embassy was severely malnourished in captivity, and is able to fit through the bars to escape the cell. You recognize this immediately due to your preparation, and command him to go to the armoury and bring thermite to cut through the cell. The ranger raccoon breaks you all out of the cell and begins disarming the bombs. You run to the armoury and see a massive assortment of weapons, explosives and keys to all types of ground vehicles. You rush to grab equipment, knowing that every second is precious as Robert escapes.',
+            'The three of you take the police car and drive off in rapid pursuit of Robert. You swerve through traffic trying to keep up, but his erratic driving and surrounding vehicles make it difficult to gain on him.',
         choices:[ 
             {
-                text: 'Select weaponry (indicate selection)',
+                text: 'Turn on the siren',
+                next: ""
+            },  
+            {
+                text: 'Shoot at his tires',
+                next: ""
+            },  
+            {
+                text: 'Turn on the siren & shoot at his tires',
                 next: ""
             },  
         ]
     },
-};
+
+        
+    sedanski: {
+        chapter: "P18-2: Steal The Sedan",
+
+        text:
+            'You shimmy down the window and pull up the lock from inside, setting off the alarm of the sedan. The three of you get in, but as you hotwire the car the police are running back to their cruiser upon hearing the alarm. The delay in getting into the car has also given Robert time to gain distance on you. You drive after Robert, but soon after are followed by the police. Their sirens help to clear traffic and gain on Robert up ahead.',
+        choices:[ 
+            {
+                text: 'Shoot at the police',
+                next: ""
+            },  
+            {
+                text: 'Shoot at Robert\'s tires',
+                next: ""
+            },  
+            {
+                text: 'Let Robert go',
+                next: ""
+            },  
+            {
+                text: 'OR: Choose your own option',
+                next: ""
+            },  
+        ]
+    },
     
 
 
