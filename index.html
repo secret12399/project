@@ -251,7 +251,7 @@ const story = {
             },
             {
                 text: "Skip to current",
-                next: "BOMBS"
+                next: "popocar"
             },
         ]
     },
@@ -779,40 +779,49 @@ const story = {
         choices:[ 
             {
                 text: 'Turn on the siren',
-                next: ""
+                next: "siren"
+            },  
+        ]
+    },
+
+    siren: {
+        chapter: "P19: Turn On The Siren",
+
+        text:
+            'You turn on the siren, clearing up some of the traffic and allowing you to gain on Robert. However, the police have become wise to you and are tracking the cruiser. You hear on the scanner that a police checkpoint has been set up five kilometers ahead.',
+        choices:[ 
+            {
+                text: 'Deal with Robert',
+                next: "robby"
             },  
             {
-                text: 'Shoot at his tires',
-                next: ""
-            },  
+                text: 'Escape',
+                next: "escape"
+            }, 
+        ]
+    },
+
+    robby: {
+        chapter: "P19-1: Deal With Robert",
+
+        text:
+            '"Boop, shoot out the tires," you say. Boop takes the AK-47 and hits Robert\'s back tire, causing him to swerve slightly and slow down to regain control. As he slows down, you take the opportunity to run him off the road. You drag him out of the car. You consider that the police cruiser is still being tracked. You drag Robert into an abandoned warehouse with Coop.',
+        choices:[ 
             {
-                text: 'Turn on the siren & shoot at his tires',
+                text: 'What do you do?',
                 next: ""
             },  
         ]
     },
 
-        
-    sedanski: {
-        chapter: "P18-2: Steal The Sedan",
+    escape: {
+        chapter: "P19-2: Escape",
 
         text:
-            'You shimmy down the window and pull up the lock from inside, setting off the alarm of the sedan. The three of you get in, but as you hotwire the car the police are running back to their cruiser upon hearing the alarm. The delay in getting into the car has also given Robert time to gain distance on you. You drive after Robert, but soon after are followed by the police. Their sirens help to clear traffic and gain on Robert up ahead.',
+            'You ignore Robert, choosing not to take the risk with the police to catch him. You pull off the main road and leave the police cruiser behind an abandoned warehouse, then shoot out the gas tank to destroy it along with any fingerprints you may have left. The three of you call a taxi and return to the RaccGang headquarters to find it completely destroyed, with no survivors remaining. After a long trip, you say goodbye to your friends and head back to your hotel to rest.',
         choices:[ 
             {
-                text: 'Shoot at the police',
-                next: ""
-            },  
-            {
-                text: 'Shoot at Robert\'s tires',
-                next: ""
-            },  
-            {
-                text: 'Let Robert go',
-                next: ""
-            },  
-            {
-                text: 'OR: Choose your own option',
+                text: 'The End',
                 next: ""
             },  
         ]
